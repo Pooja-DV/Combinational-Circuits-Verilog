@@ -1,0 +1,121 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/suriy/OneDrive/Desktop/assignment/mux8x1
+vmux2x1
+Z1 !s110 1787397804
+!i10b 1
+!s100 zdlV1;^mggcDCGY@6NNgY2
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I<Do8H?gXY[lhQDQLTFDnn1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1787070808
+8mux2x1.v
+Fmux2x1.v
+!i122 4
+L0 1 5
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1787397804.000000
+!s107 mux8x1_use42.v|mux4x1_behav.v|mux2x1.v|tb_mux8x1_use42.v|
+Z6 !s90 -reportprogress|300|tb_mux8x1_use42.v|
+!i113 1
+Z7 tCvgOpt 0
+vmux4x1
+!s110 1787160999
+!i10b 1
+!s100 RenD_0_6PI5^P_?ADVa_13
+R2
+I^:NecGCP_F4mdh?1FMDai3
+R3
+R0
+w1787153902
+8mux4x1_dfm.v
+Fmux4x1_dfm.v
+!i122 2
+L0 1 6
+R4
+r1
+!s85 0
+31
+!s108 1787160999.000000
+!s107 mux8x1_struct.v|mux4x1_dfm.v|tb_mux8x1_struct.v|
+!s90 -reportprogress|300|tb_mux8x1_struct.v|
+!i113 1
+R7
+vmux4x1_behav
+R1
+!i10b 1
+!s100 I9mYXehR26M8d02Hg?UQQ2
+R2
+I0ngAImgA[F6J_ozZbhWEo2
+R3
+R0
+w1787126170
+8mux4x1_behav.v
+Fmux4x1_behav.v
+!i122 4
+L0 1 8
+R4
+r1
+!s85 0
+31
+R5
+Z8 !s107 mux8x1_use42.v|mux4x1_behav.v|mux2x1.v|tb_mux8x1_use42.v|
+R6
+!i113 1
+R7
+vmux8x1
+R1
+!i10b 1
+!s100 @9bk1E2KThieH04a0e52?2
+R2
+I5=VJ3Y@TPaBmTmE]=<Z042
+R3
+R0
+w1787397178
+8mux8x1_use42.v
+Fmux8x1_use42.v
+!i122 4
+L0 1 10
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+vtb
+R1
+!i10b 1
+!s100 _KdfKCPoCfA>3M7gAm2dF3
+R2
+Iz>C9@RdUcf6Fe6L;KQzB23
+R3
+R0
+w1787397798
+8tb_mux8x1_use42.v
+Ftb_mux8x1_use42.v
+!i122 4
+L0 4 13
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7

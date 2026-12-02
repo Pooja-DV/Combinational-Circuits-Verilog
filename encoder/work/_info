@@ -1,0 +1,77 @@
+m255
+K4
+z2
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/suriy/OneDrive/Desktop/assignment/encoder
+vencoder2_1
+!s110 1787464610
+!i10b 1
+!s100 FOg^aTJMceE2Sm_6BEgj31
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+ISNIXO6gUYPK`TUn;3kaW;0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1787464497
+8encoder2_1.v
+Fencoder2_1.v
+!i122 6
+L0 1 9
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1787464610.000000
+!s107 encoder2_1.v|tb_encoder2_1.v|
+!s90 -reportprogress|300|tb_encoder2_1.v|
+!i113 1
+Z4 tCvgOpt 0
+vencoder_4x2
+!s110 1788373375
+!i10b 1
+!s100 bdR^?]9;iRUmIh:FF6daj1
+R1
+I3A4A2gRHX_co>>R0]VN2Z1
+R2
+R0
+w1787467027
+8encoder_4x2behav.v
+Fencoder_4x2behav.v
+!i122 22
+L0 1 12
+R3
+r1
+!s85 0
+31
+Z5 !s108 1788373375.000000
+!s107 encoder_4x2behav.v|tb_encoder_4x2behav.v|
+Z6 !s90 -reportprogress|300|tb_encoder_4x2behav.v|
+!i113 1
+R4
+vtb
+!s110 1788373376
+!i10b 1
+!s100 Q77hP]a0;ZAd:?Qo01zXb0
+R1
+I3O_A1n]LzOjiImWziX9?P0
+R2
+R0
+w1787467121
+8tb_encoder_4x2behav.v
+Ftb_encoder_4x2behav.v
+!i122 22
+L0 2 13
+R3
+r1
+!s85 0
+31
+R5
+Z7 !s107 encoder_4x2behav.v|tb_encoder_4x2behav.v|
+R6
+!i113 1
+R4

@@ -1,0 +1,77 @@
+m255
+K4
+z2
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/suriy/OneDrive/Desktop/assignment/full adder
+vfa
+Z1 !s110 1787124903
+!i10b 1
+!s100 :[MPQaegkVdHB1eJhST;E3
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I3hzQ0bDnNWUM8bP=dJK7o2
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1787124045
+8fa_useha.v
+Ffa_useha.v
+!i122 6
+L0 1 8
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1787124903.000000
+!s107 fa_useha.v|ha.v|tb_fa_useha.v|
+Z6 !s90 -reportprogress|300|tb_fa_useha.v|
+!i113 1
+Z7 tCvgOpt 0
+vha
+R1
+!i10b 1
+!s100 ]<cP=^UBbG3Ee42?iX52g3
+R2
+IVHR_3SzRFIS7m=ddMgLdS3
+R3
+R0
+w1787066560
+8ha.v
+Fha.v
+!i122 6
+L0 1 7
+R4
+r1
+!s85 0
+31
+R5
+Z8 !s107 fa_useha.v|ha.v|tb_fa_useha.v|
+R6
+!i113 1
+R7
+vtb
+R1
+!i10b 1
+!s100 ;e1?OEBeG>?b0ooVcJC:82
+R2
+IW0M_Og_:XGBN^jdXGkbCW3
+R3
+R0
+w1787124894
+8tb_fa_useha.v
+Ftb_fa_useha.v
+!i122 6
+L0 3 13
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
